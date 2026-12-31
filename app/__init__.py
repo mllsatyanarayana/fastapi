@@ -1,0 +1,1 @@
+"""FastAPI incident management application."""
